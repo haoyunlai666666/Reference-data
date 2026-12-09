@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T07:36:21.966974+08:00",
-  "date": "20261209",
+  "generated_at": "2026-12-10T07:40:59.958236+08:00",
+  "date": "20261210",
   "status": "ok",
-  "run_id": "48177146396",
-  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/48177146396",
+  "run_id": "48420998036",
+  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/48420998036",
   "artifact_name": "reference-excels",
   "report_url": "https://reference-data.onrender.com/report?key=rep-9sgg-my4v-wq5e",
   "summary": {
@@ -55,20 +55,20 @@
     {
       "key": "chp",
       "label": "国家药品标准物质目录 (ChP)",
-      "filename": "chp_20261209.xlsx",
-      "size_bytes": 318333
+      "filename": "chp_20261210.xlsx",
+      "size_bytes": 318314
     },
     {
       "key": "edqm",
       "label": "EDQM 欧洲药典",
-      "filename": "edqm_20261209.xlsx",
-      "size_bytes": 203754
+      "filename": "edqm_20261210.xlsx",
+      "size_bytes": 203733
     },
     {
       "key": "usp",
       "label": "USP 美国药典",
-      "filename": "usp_20261209.xls",
-      "size_bytes": 15504856
+      "filename": "usp_20261210.xls",
+      "size_bytes": 15505244
     }
   ],
   "catalog": {
