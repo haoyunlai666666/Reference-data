@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T07:28:09.336508+08:00",
-  "date": "20261211",
+  "generated_at": "2026-12-12T07:58:46.660987+08:00",
+  "date": "20261212",
   "status": "ok",
-  "run_id": "48663062137",
-  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/48663062137",
+  "run_id": "48889594965",
+  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/48889594965",
   "artifact_name": "reference-excels",
   "report_url": "https://reference-data.onrender.com/report?key=rep-9sgg-my4v-wq5e",
   "summary": {
@@ -11,7 +11,7 @@
     "error_total": 0,
     "missing_total": 0,
     "skipped_total": 0,
-    "log_error_total": 0
+    "log_error_total": 2
   },
   "sources": {
     "chp": {
@@ -34,7 +34,7 @@
       "source_file": "EDQM_Catalog_Output.xlsx",
       "source_exists": true,
       "checked": 0,
-      "catalog_rows": 3292,
+      "catalog_rows": 3294,
       "missing": [],
       "error": ""
     },
@@ -46,7 +46,7 @@
       "source_file": "usprefstd.xls",
       "source_exists": true,
       "checked": 0,
-      "catalog_rows": 6433,
+      "catalog_rows": 6440,
       "missing": [],
       "error": ""
     }
@@ -55,20 +55,20 @@
     {
       "key": "chp",
       "label": "国家药品标准物质目录 (ChP)",
-      "filename": "chp_20261211.xlsx",
-      "size_bytes": 318599
+      "filename": "chp_20261212.xlsx",
+      "size_bytes": 318621
     },
     {
       "key": "edqm",
       "label": "EDQM 欧洲药典",
-      "filename": "edqm_20261211.xlsx",
-      "size_bytes": 203732
+      "filename": "edqm_20261212.xlsx",
+      "size_bytes": 203861
     },
     {
       "key": "usp",
       "label": "USP 美国药典",
-      "filename": "usp_20261211.xls",
-      "size_bytes": 15505701
+      "filename": "usp_20261212.xls",
+      "size_bytes": 15522711
     }
   ],
   "catalog": {
@@ -82,17 +82,28 @@
     "edqm": {
       "label": "EDQM 欧洲药典",
       "short": "EP",
-      "total": 3292,
+      "total": 3294,
       "columns": 12,
       "ok": true
     },
     "usp": {
       "label": "USP 美国药典",
       "short": "USP",
-      "total": 6433,
+      "total": 6440,
       "columns": 25,
       "ok": true
     }
   },
-  "log_errors": []
+  "log_errors": [
+    {
+      "file": "01_duibi.log",
+      "line": 6,
+      "text": "[请求中断] 经过多次指数重试后，服务器依然返回错误或超时: HTTPConnectionPool(host='aoc.nidc.org.cn', port=80): Read timed out. (read timeout=15)"
+    },
+    {
+      "file": "01_duibi.log",
+      "line": 4436,
+      "text": "[警告] 文件小于 256KB，说明未完全下载。10 秒后自动重新运行..."
+    }
+  ]
 }
