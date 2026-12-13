@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T07:54:23.135108+08:00",
-  "date": "20261213",
+  "generated_at": "2026-12-14T07:41:53.111491+08:00",
+  "date": "20261214",
   "status": "ok",
-  "run_id": "49034676683",
-  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/49034676683",
+  "run_id": "49172819903",
+  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/49172819903",
   "artifact_name": "reference-excels",
   "report_url": "https://reference-data.onrender.com/report?key=rep-9sgg-my4v-wq5e",
   "summary": {
@@ -11,7 +11,7 @@
     "error_total": 0,
     "missing_total": 0,
     "skipped_total": 0,
-    "log_error_total": 2
+    "log_error_total": 0
   },
   "sources": {
     "chp": {
@@ -55,20 +55,20 @@
     {
       "key": "chp",
       "label": "国家药品标准物质目录 (ChP)",
-      "filename": "chp_20261213.xlsx",
-      "size_bytes": 318621
+      "filename": "chp_20261214.xlsx",
+      "size_bytes": 318624
     },
     {
       "key": "edqm",
       "label": "EDQM 欧洲药典",
-      "filename": "edqm_20261213.xlsx",
-      "size_bytes": 203860
+      "filename": "edqm_20261214.xlsx",
+      "size_bytes": 203861
     },
     {
       "key": "usp",
       "label": "USP 美国药典",
-      "filename": "usp_20261213.xls",
-      "size_bytes": 15521994
+      "filename": "usp_20261214.xls",
+      "size_bytes": 15522169
     }
   ],
   "catalog": {
@@ -94,16 +94,5 @@
       "ok": true
     }
   },
-  "log_errors": [
-    {
-      "file": "01_duibi.log",
-      "line": 6,
-      "text": "[请求中断] 经过多次指数重试后，服务器依然返回错误或超时: HTTPConnectionPool(host='aoc.nidc.org.cn', port=80): Read timed out. (read timeout=15)"
-    },
-    {
-      "file": "01_duibi.log",
-      "line": 4436,
-      "text": "[警告] 文件小于 256KB，说明未完全下载。10 秒后自动重新运行..."
-    }
-  ]
+  "log_errors": []
 }
