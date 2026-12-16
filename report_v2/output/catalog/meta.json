@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:43:30.440627+08:00",
-  "date": "20261216",
+  "generated_at": "2026-12-17T07:31:57.642530+08:00",
+  "date": "20261217",
   "sources": {
     "chp": {
       "label": "国家药品标准物质目录 (ChP)",
@@ -19,7 +19,7 @@
     "usp": {
       "label": "USP 美国药典",
       "short": "USP",
-      "total": 6443,
+      "total": 6444,
       "columns": 25,
       "ok": true
     }
