@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T07:37:27.237274+08:00",
-  "date": "20261218",
+  "generated_at": "2026-12-19T07:57:35.434118+08:00",
+  "date": "20261219",
   "status": "ok",
-  "run_id": "50173515574",
-  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/50173515574",
+  "run_id": "50402126633",
+  "run_url": "https://github.com/haoyunlai666666/Reference-data/actions/runs/50402126633",
   "artifact_name": "reference-excels",
   "report_url": "https://reference-data.onrender.com/report?key=rep-9sgg-my4v-wq5e",
   "summary": {
@@ -11,7 +11,7 @@
     "error_total": 0,
     "missing_total": 0,
     "skipped_total": 0,
-    "log_error_total": 0
+    "log_error_total": 2
   },
   "sources": {
     "chp": {
@@ -34,7 +34,7 @@
       "source_file": "EDQM_Catalog_Output.xlsx",
       "source_exists": true,
       "checked": 0,
-      "catalog_rows": 3294,
+      "catalog_rows": 3295,
       "missing": [],
       "error": ""
     },
@@ -55,20 +55,20 @@
     {
       "key": "chp",
       "label": "国家药品标准物质目录 (ChP)",
-      "filename": "chp_20261218.xlsx",
-      "size_bytes": 318638
+      "filename": "chp_20261219.xlsx",
+      "size_bytes": 318637
     },
     {
       "key": "edqm",
       "label": "EDQM 欧洲药典",
-      "filename": "edqm_20261218.xlsx",
-      "size_bytes": 203804
+      "filename": "edqm_20261219.xlsx",
+      "size_bytes": 203979
     },
     {
       "key": "usp",
       "label": "USP 美国药典",
-      "filename": "usp_20261218.xls",
-      "size_bytes": 15535081
+      "filename": "usp_20261219.xls",
+      "size_bytes": 15535786
     }
   ],
   "catalog": {
@@ -94,5 +94,16 @@
       "ok": true
     }
   },
-  "log_errors": []
+  "log_errors": [
+    {
+      "file": "01_duibi.log",
+      "line": 5,
+      "text": "[请求中断] 经过多次指数重试后，服务器依然返回错误或超时: HTTPConnectionPool(host='aoc.nidc.org.cn', port=80): Read timed out. (read timeout=15)"
+    },
+    {
+      "file": "01_duibi.log",
+      "line": 4435,
+      "text": "[警告] 文件小于 256KB，说明未完全下载。10 秒后自动重新运行..."
+    }
+  ]
 }
