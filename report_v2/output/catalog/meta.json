@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T07:27:28.741813+08:00",
-  "date": "20261228",
+  "generated_at": "2026-12-29T07:27:40.584284+08:00",
+  "date": "20261229",
   "sources": {
     "chp": {
       "label": "国家药品标准物质目录 (ChP)",
       "short": "ChP",
-      "total": 5980,
+      "total": 5982,
       "columns": 8,
       "ok": true
     },
